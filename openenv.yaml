@@ -1,0 +1,14 @@
+name: CampusOpsAI
+version: 0.1.0
+description: "An OpenEnv environment where an AI agent helps a student survive a crisis week of academic deadlines, exams, attendance, and burnout risk."
+environment:
+  type: python
+  entrypoint: python env.py
+  tasks:
+    - easy
+    - medium
+    - hard
+metadata:
+  author: CampusOps AI Team
+  license: apache-2.0
+  homepage: https://github.com/example/campusops-ai
